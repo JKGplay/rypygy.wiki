@@ -1,0 +1,1 @@
+# Wstęp i opis sposobu działania aplikacji
