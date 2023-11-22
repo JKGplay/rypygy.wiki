@@ -16,7 +16,7 @@ Aleksander Kunczka<br>
 Mateusz Polok<br>
 
 ### Użyte źródła:
-- Dokumentacja Android Studio<br>
+- [ ] Dokumentacja Android Studio<br>
 - Lekcje Pana Walicy<br>
 - Stack overflow<br>
 - W3Schools
