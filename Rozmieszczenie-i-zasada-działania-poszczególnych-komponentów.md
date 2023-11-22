@@ -1,0 +1,1 @@
+Rozmieszczenie i zasada działania poszczególnych komponentów
