@@ -1,1 +1,1 @@
-# Wstęp i opis sposobu działania aplikacji
+Wstęp i opis sposobu działania aplikacji
