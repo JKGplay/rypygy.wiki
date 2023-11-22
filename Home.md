@@ -8,16 +8,18 @@
 5. [Rozmieszczenie i zasada działania poszczególnych komponentów](#rozmieszczenie-i-zasada-działania-poszczególnych-komponentów)
 
 ### Autorzy: 
-**Jan Gańczarczyk**
-**Paweł Błahut**
-Specjalne podziękowania dla:
-Aleksander Kunczka
-Mateusz Polok
-Użyte źródła:
-Dokumentacja Android Studio
-Lekcje Pana Walicy
-Stack overflow
-W3Schools
+**Jan Gańczarczyk**<br>
+**Paweł Błahut**<br>
+
+### Specjalne podziękowania dla:
+Aleksander Kunczka<br>
+Mateusz Polok<br>
+
+### Użyte źródła:
+- Dokumentacja Android Studio<br>
+- Lekcje Pana Walicy<br>
+- Stack overflow<br>
+- W3Schools
 
 
 
