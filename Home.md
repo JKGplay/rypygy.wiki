@@ -1,4 +1,4 @@
-Dokumentacja techniczna aplikacji Wrath of Kunczka
+**Dokumentacja techniczna aplikacji Wrath of Kunczka**
 
 **Autorzy:**<br>
 - Jan Gańczarczyk
